@@ -118,3 +118,5 @@ writing:
 - You are responsible for your own DeepAI account and for complying with DeepAI's terms of service.
 - This project is not affiliated with DeepAI.
 - Catalog changes happen upstream without notice — `GET /v1/models` is always the source of truth.
+
+*This project was made using [REA Bridge](https://github.com/keicodex/rea-bridge).*
